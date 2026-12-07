@@ -1,5 +1,3 @@
-"use client";
-
 import { useRouteLoading } from "@/lib/hooks/useRouteLoading";
 
 export default function ProgressBar() {

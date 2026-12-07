@@ -1,7 +1,4 @@
-"use client";
-
 import { useEffect, useState } from "react";
-import Image from "next/image";
 
 export default function SplashScreen({ onDone }: { onDone: () => void }) {
   const [phase, setPhase] = useState<"show" | "fade">("show");
@@ -22,7 +19,8 @@ export default function SplashScreen({ onDone }: { onDone: () => void }) {
       }`}
     >
       <div className="relative mb-8">
-        <Image
+        <img
+          fetchPriority="high"
           src="/amarchi_logo.png"
           alt="AM Archi Vision"
           width={280}
@@ -45,7 +43,7 @@ export default function SplashScreen({ onDone }: { onDone: () => void }) {
         ))}
       </div>
 
-      <style jsx>{`
+      <style>{`
         @keyframes splashDot {
           0%,
           80%,

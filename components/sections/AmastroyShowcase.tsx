@@ -1,7 +1,4 @@
-"use client";
-
 import { useState, useEffect, useRef } from "react";
-import Image from "next/image";
 import { useLang } from "@/components/ui/LanguageProvider";
 
 const showcaseImages = [
@@ -79,11 +76,11 @@ export default function AmastroyShowcase() {
                   i === active ? "opacity-100" : "opacity-0"
                 }`}
               >
-                <Image
+                <img
+                  loading="lazy"
                   src={img.src}
                   alt={t.amastroy.captions[i]}
-                  fill
-                  className="object-cover"
+                  className="absolute inset-0 h-full w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/20 to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-6">

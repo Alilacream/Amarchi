@@ -1,6 +1,4 @@
-"use client";
-
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import { useLang } from "@/components/ui/LanguageProvider";
 
 const iconMap: Record<string, React.ReactNode> = {
@@ -72,7 +70,7 @@ export default function ServicesSection() {
 
         <div className="mt-12 text-center">
           <Link
-            href="/services"
+            to="/services"
             className="inline-flex items-center gap-2 text-accent font-semibold hover:gap-3 transition-all duration-200"
           >
             {t.servicesSection.link}

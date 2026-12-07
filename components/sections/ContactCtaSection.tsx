@@ -1,6 +1,4 @@
-"use client";
-
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import { useLang } from "@/components/ui/LanguageProvider";
 
 export default function ContactCtaSection() {
@@ -23,13 +21,13 @@ export default function ContactCtaSection() {
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Link
-              href="/contact"
+              to="/contact"
               className="inline-flex items-center px-8 py-4 bg-primary text-dark font-semibold rounded-sm hover:bg-primary/90 transition-all duration-200 hover:shadow-lg hover:shadow-primary/20"
             >
               {t.contactCta.btn1}
             </Link>
             <Link
-              href="/services"
+              to="/services"
               className="inline-flex items-center px-8 py-4 border-2 border-primary text-primary font-semibold rounded-sm hover:bg-primary hover:text-dark transition-all duration-200"
             >
               {t.contactCta.btn2}

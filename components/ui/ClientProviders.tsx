@@ -1,5 +1,3 @@
-"use client";
-
 import { useState, useEffect, useCallback } from "react";
 import SplashScreen from "@/components/ui/SplashScreen";
 import ProgressBar from "@/components/ui/ProgressBar";

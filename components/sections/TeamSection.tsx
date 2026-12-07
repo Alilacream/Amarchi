@@ -1,6 +1,3 @@
-"use client";
-
-import Image from "next/image";
 import { teamMembers } from "@/lib/data";
 import { useLang } from "@/components/ui/LanguageProvider";
 
@@ -29,11 +26,11 @@ export default function TeamSection() {
               key={member.name}
               className="group relative h-[420px] rounded-sm overflow-hidden cursor-pointer"
             >
-              <Image
+              <img
+                loading="lazy"
                 src={member.image}
                 alt={member.name}
-                fill
-                className="object-cover transition-all duration-500 group-hover:blur-sm group-hover:scale-110"
+                className="absolute inset-0 h-full w-full object-cover transition-all duration-500 group-hover:blur-sm group-hover:scale-110"
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />

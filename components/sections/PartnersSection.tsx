@@ -1,6 +1,3 @@
-"use client";
-
-import Image from "next/image";
 import { partners } from "@/lib/data";
 import { useLang } from "@/components/ui/LanguageProvider";
 
@@ -34,11 +31,11 @@ export default function PartnersSection() {
                 className="flex flex-col items-center justify-center p-8 bg-secondary/30 rounded-sm border border-border hover:border-accent/30 transition-all duration-300"
               >
                 <div className="relative w-40 h-24 mb-4">
-                  <Image
+                  <img
+                    loading="lazy"
                     src={partner.image}
                     alt={partner.name}
-                    fill
-                    className="object-contain"
+                    className="absolute inset-0 h-full w-full object-contain"
                   />
                 </div>
                 <h3 className="text-lg font-semibold text-dark text-center">{partner.name}</h3>

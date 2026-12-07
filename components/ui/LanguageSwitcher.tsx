@@ -1,5 +1,3 @@
-"use client";
-
 import { useLang } from "./LanguageProvider";
 import type { Lang } from "@/lib/i18n";
 

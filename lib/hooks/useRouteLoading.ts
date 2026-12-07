@@ -1,7 +1,5 @@
-"use client";
-
 import { useEffect, useState, useRef } from "react";
-import { usePathname } from "next/navigation";
+import { useLocation } from "react-router-dom";
 
 const MIN_DURATION = 400;
 const MAX_DURATION = 1200;
@@ -12,7 +10,7 @@ export function useRouteLoading() {
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const startRef = useRef<number>(0);
 
-  const pathname = usePathname();
+  const { pathname } = useLocation();
 
   useEffect(() => {
     setLoading(true);

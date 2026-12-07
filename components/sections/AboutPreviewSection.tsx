@@ -1,6 +1,4 @@
-"use client";
-
-import Link from "next/link";
+import { Link } from "react-router-dom";
 import { useLang } from "@/components/ui/LanguageProvider";
 
 const statValues = ["4+", "10+", "4+", "6"];
@@ -28,7 +26,7 @@ export default function AboutPreviewSection() {
             </p>
             <div className="mt-8">
               <Link
-                href="/about"
+                to="/about"
                 className="inline-flex items-center gap-2 text-accent font-semibold hover:gap-3 transition-all duration-200"
               >
                 {t.aboutPreview.link}
